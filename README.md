@@ -33,7 +33,7 @@ data/hw4_realse_dataset/
 
 ## Training
 
-Main scratch training:
+Main training:
 
 ```bash
 python train.py --epochs 220 --batch-size 8 --crop-size 128 --dim 64 \
@@ -81,12 +81,6 @@ python eval_val.py \
   --tta --tta-mode d4
 ```
 
-The selected validation checkpoint reached:
-
-```text
-val_psnr=31.7063 rain=30.2031 snow=33.2095
-```
-
 ## Inference and Submission
 
 ```bash
@@ -100,4 +94,5 @@ python infer.py \
 python make_submission.py --pred submissions/pred.npz --zip submissions/pred.zip
 ```
 
-The CodaBench archive contains `pred.npz` at the archive root.
+## Performance Snapshot
+![alt text](image.png)
